@@ -1,0 +1,21 @@
+# compiled C executables
+/hello
+/memory-lab/heap
+/memory-lab/pointers
+/process-lab/fork_demo
+/virtual-memory-lab/address_space
+/lisp-program/prompt
+
+# Object files
+
+*.o
+
+# Debugging files
+
+*.core
+core
+
+# Temporary files
+
+*~
+*.tmp
